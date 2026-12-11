@@ -1,0 +1,9 @@
+{
+    "device_ip": "192.0.2.1",
+    "simulated": true,
+    "audit_time": "2026-12-11T04:10:39+01:00",
+    "checks": {
+        "password_encryption": true,
+        "telnet_disabled": false
+    }
+}
